@@ -1,0 +1,1 @@
+The test is green because it mocks the database, the network, and the function it's supposed to test.
